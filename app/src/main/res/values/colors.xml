@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_teal">#0F766E</color>
+    <color name="primary_dark">#115E59</color>
+    <color name="accent_amber">#D97706</color>
+    <color name="amber_light">#FEF3C7</color>
+    <color name="bg_light">#F4F7F6</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#1E293B</color>
+    <color name="text_muted">#64748B</color>
+    <color name="error_red">#B91C1C</color>
+</resources>

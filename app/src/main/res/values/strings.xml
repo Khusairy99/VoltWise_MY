@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">VoltWise MY</string>
+    <string name="title_saved_bills">Saved Bills</string>
+    <string name="title_bill_detail">Bill Details</string>
+    <string name="title_about">About Developer</string>
+
+    <string name="helpful_notice">Notice: Charges follow tiered blocks (21.8, 33.4, 51.6, and 54.6 sen/kWh). All calculations are stored offline in your local database.</string>
+    <string name="how_to_use">1. Choose a Month (Jan–Dec).\n2. Enter electricity usage from 1 to 1000 kWh.\n3. Adjust the rebate slider (0%–5%) and tap Calculate &amp; Save.\n4. Tap Saved Bills to view, edit, or delete entries.</string>
+
+    <string name="student_name">Khalil Khusairy Bin Umarmayah</string>
+    <string name="student_id">Student ID: 2024829138</string>
+    <string name="course_info">Course: Mobile Technology</string>
+    <string name="copyright_notice">© 2026 KhusairyK. All rights reserved.</string>
+    <string name="github_url">https://github.com/your-username/voltwise-my</string>
+</resources>
